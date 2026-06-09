@@ -1,0 +1,402 @@
+[
+    [
+        "C:\\\\Program Files\\\\Epic Games\\\\Launcher\\\\Portal\\\\Extras\\\\EOS\\\\EpicOnlineServicesInstaller.exe",
+        303944592
+    ],
+    [
+        "C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\148.0.7778.168\\\\chrome.dll",
+        282067096
+    ],
+    [
+        "C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\148.0.7778.179\\\\chrome.dll",
+        281878680
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\lib\\\\app.jar",
+        242626634
+    ],
+    [
+        "C:\\\\Program Files\\\\Epic Games\\\\Launcher\\\\Portal\\\\Extras\\\\Overlay\\\\Win64\\\\libcef.dll",
+        240865208
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\jbr\\\\bin\\\\libcef.dll",
+        237997920
+    ],
+    [
+        "C:\\\\Program Files\\\\Epic Games\\\\Launcher\\\\Portal\\\\Extras\\\\Overlay\\\\Win32\\\\libcef.dll",
+        208272312
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft VS Code\\\\Code.exe",
+        196042312
+    ],
+    [
+        "C:\\\\Program Files\\\\Mozilla Firefox\\\\xul.dll",
+        164136576
+    ],
+    [
+        "C:\\\\Program Files\\\\Cisco Packet Tracer 9.0.0\\\\bin\\\\Qt6WebEngineCore.dll",
+        162149376
+    ],
+    [
+        "C:\\\\Program Files\\\\Epic Games\\\\Launcher\\\\Engine\\\\Binaries\\\\ThirdParty\\\\CEF3\\\\Win64\\\\libcef.dll",
+        153125304
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft OneDrive\\\\26.078.0426.0002\\\\OneDriveSetup.exe",
+        112447336
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft OneDrive\\\\Update\\\\OneDriveSetup.exe",
+        112447336
+    ],
+    [
+        "C:\\\\Program Files\\\\Cisco Packet Tracer 9.0.0\\\\bin\\\\PacketTracer.exe",
+        106822376
+    ],
+    [
+        "C:\\\\Program Files\\\\Wireshark\\\\libwireshark.dll",
+        94107944
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\plugins\\\\restClient\\\\lib\\\\graalvm.js.jar",
+        90352382
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesCommonX64\\\\Microsoft Shared\\\\Office16\\\\DataModelv16\\\\msmdlocal_xl.dll",
+        85660136
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesX64\\\\Microsoft Analysis Services\\\\AS OLEDB\\\\140\\\\msmdlocal.dll",
+        84040760
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\plugins\\\\pycharm-pro-sharedIndexes-bundled\\\\python-sdk\\\\python-sdk-f2b7a9f6281b-6e1f45a539f7.ijx",
+        83632559
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesCommonX64\\\\Microsoft Shared\\\\Office16\\\\MSORES.DLL",
+        83252512
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesCommonX86\\\\Microsoft Shared\\\\Office16\\\\MSORES.DLL",
+        83251992
+    ],
+    [
+        "C:\\\\Program Files\\\\Cisco Packet Tracer 9.0.0\\\\font\\\\CiscoFont",
+        81524074
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Office16\\\\EXCEL.EXE",
+        75917120
+    ],
+    [
+        "C:\\\\Program Files\\\\Google\\\\Drive File Stream\\\\125.0.0.0\\\\GoogleDriveFS.exe",
+        75838616
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft OneDrive\\\\26.078.0426.0002\\\\OneDrive.Sync.Service.dll",
+        70014312
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\plugins\\\\aiplayground\\\\lib\\\\modules\\\\intellij.aiplayground.python.jar",
+        69120422
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\plugins\\\\fullLine\\\\full-line-model-python-v2.zip",
+        68856956
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\plugins\\\\fullLine\\\\lib\\\\modules\\\\intellij.ml.llm.completion.trigger.model.jar",
+        67752598
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\plugins\\\\python-ce\\\\lib\\\\modules\\\\intellij.python.ml.features.jar",
+        67447614
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\jbr\\\\lib\\\\modules",
+        66610607
+    ],
+    [
+        "C:\\\\Program Files\\\\Acrylic Suite\\\\Launcher\\\\Acrylic.exe",
+        64967128
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesX86\\\\Microsoft Analysis Services\\\\AS OLEDB\\\\140\\\\msmdlocal.dll",
+        61992544
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesCommonX64\\\\Microsoft Shared\\\\Office16\\\\DataModel\\\\msmdlocal_xl.dll",
+        57355680
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Office16\\\\WWLIB.DLL",
+        56954168
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Office16\\\\ADDINS\\\\Microsoft Power Query for Excel Integrated\\\\bin\\\\Microsoft.Mashup.Client.Excel.Themes.dll",
+        56240968
+    ],
+    [
+        "C:\\\\Program Files\\\\Riot Vanguard\\\\vgc.exe",
+        55806032
+    ],
+    [
+        "C:\\\\Program Files\\\\Oracle\\\\VirtualBox\\\\VBoxGuestAdditions.iso",
+        53153792
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\plugins\\\\terminal\\\\lib\\\\terminal-completion-db-with-extensions.jar",
+        52513195
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Office16\\\\excelcnv.exe",
+        52009712
+    ],
+    [
+        "C:\\\\Program Files\\\\Epic Games\\\\Launcher\\\\Portal\\\\Binaries\\\\Win64\\\\EpicGamesLauncher.exe",
+        51722680
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Office16\\\\ADDINS\\\\Microsoft Power Query for Excel Integrated\\\\bin\\\\Microsoft.Mashup.Client.UI.dll",
+        49459512
+    ],
+    [
+        "C:\\\\Program Files\\\\Mozilla Firefox\\\\browser\\\\omni.ja",
+        46151213
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Office16\\\\OUTLOOK.EXE",
+        46056264
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Office16\\\\MSOCRRES.ORP",
+        44266290
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\plugins\\\\javascript-plugin\\\\lib\\\\javascript-plugin.jar",
+        43999092
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesCommonX64\\\\Microsoft Shared\\\\Office16\\\\AI\\\\lmgpu4.dll",
+        43945640
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesCommonX64\\\\Microsoft Shared\\\\Office16\\\\AI\\\\lmgpu2.dll",
+        43857568
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesCommonX64\\\\Microsoft Shared\\\\Office16\\\\AI\\\\lmgpu3.dll",
+        43855000
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesCommonX64\\\\Microsoft Shared\\\\Office16\\\\AI\\\\lmgpu1.dll",
+        43753632
+    ],
+    [
+        "C:\\\\Program Files\\\\Mozilla Firefox\\\\omni.ja",
+        43728200
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesCommonX64\\\\Microsoft Shared\\\\Office16\\\\AI\\\\lmgpu0.dll",
+        43665024
+    ],
+    [
+        "C:\\\\Program Files\\\\Riot Vanguard\\\\vgk.sys",
+        43580536
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Office16\\\\LyncDesktopSmartBitmapResources.dll",
+        43579128
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\plugins\\\\DatabaseTools\\\\lib\\\\database-plugin.jar",
+        43435439
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesCommonX64\\\\Microsoft Shared\\\\Office16\\\\MSO.DLL",
+        39561504
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Office16\\\\ADDINS\\\\Microsoft Power Query for Excel Integrated\\\\bin\\\\Microsoft.Mashup.Client.Desktop.UI.dll",
+        39111560
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\plugins\\\\python\\\\debugger-eggs-output\\\\pydevd-pycharm.egg",
+        38339000
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\debug-eggs\\\\pydevd-pycharm.egg",
+        38338980
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\plugins\\\\python-ce\\\\lib\\\\modules\\\\intellij.python.community.impl.jar",
+        37565102
+    ],
+    [
+        "C:\\\\Program Files\\\\NordVPN\\\\NordSec ThreatProtection\\\\8.2.8.0\\\\pdfium.dll",
+        36379584
+    ],
+    [
+        "C:\\\\Program Files\\\\NordVPN\\\\NordSec ThreatProtection\\\\8.3.5.0\\\\pdfium.dll",
+        36379584
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\lib\\\\util-8.jar",
+        35710664
+    ],
+    [
+        "C:\\\\Program Files\\\\Google\\\\Drive File Stream\\\\125.0.0.0\\\\drivefsext.dll",
+        35586200
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Office16\\\\Uc.dll",
+        35408240
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Office16\\\\PPCORE.DLL",
+        35379968
+    ],
+    [
+        "C:\\\\Program Files\\\\Google\\\\Drive File Stream\\\\account_export_tool.exe",
+        34930840
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Office16\\\\sdxs\\\\FA000000109\\\\OfflineFiles\\\\taskpane_0ee3dc89376eef9effdf89eca763bb41.js",
+        34715827
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\lib\\\\module-intellij.libraries.icu4j.jar",
+        34283300
+    ],
+    [
+        "C:\\\\Program Files\\\\Google\\\\Drive File Stream\\\\diagnostic_tool.exe",
+        33958040
+    ],
+    [
+        "C:\\\\Program Files\\\\Google\\\\Drive File Stream\\\\125.0.0.0\\\\x86\\\\drivefsext.dll",
+        33260696
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesX86\\\\Microsoft Analysis Services\\\\AS OLEDB\\\\140\\\\xmsrv.dll",
+        32760872
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\lib\\\\modules\\\\intellij.charts.jar",
+        32663880
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Office16\\\\PROOF\\\\MSGR8EN.LEX",
+        31312396
+    ],
+    [
+        "C:\\\\Program Files\\\\Mozilla Firefox\\\\dxcompiler.dll",
+        30374528
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesCommonX86\\\\Microsoft Shared\\\\Office16\\\\MSO.DLL",
+        30303512
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\lib\\\\modules\\\\intellij.ide.startup.importSettings.jar",
+        30225846
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\jbr\\\\bin\\\\server\\\\classes.jsa",
+        30081024
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\jbr\\\\bin\\\\server\\\\classes_nocoops.jsa",
+        30081024
+    ],
+    [
+        "C:\\\\Program Files\\\\Acrylic Suite\\\\Launcher\\\\Installers\\\\Acrylic_Wi-Fi_Heatmaps_v5.1.9454.22991.bin",
+        30047995
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesX64\\\\Microsoft Analysis Services\\\\AS OLEDB\\\\140\\\\xmsrv.dll",
+        29508176
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesCommonX64\\\\Microsoft Shared\\\\Office16\\\\DataModelv16\\\\xmsrv_xl.dll",
+        29485056
+    ],
+    [
+        "C:\\\\Program Files\\\\Oracle\\\\VirtualBox\\\\UICommon.dll",
+        28927320
+    ],
+    [
+        "C:\\\\Program Files\\\\Common Files\\\\microsoft shared\\\\ClickToRun\\\\OfficeC2RClient.exe",
+        28550040
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Office16\\\\ADDINS\\\\Microsoft Power Query for Excel Integrated\\\\bin\\\\Microsoft.Fabric.DatahubEmbed.Resources.dll",
+        27407680
+    ],
+    [
+        "C:\\\\Program Files\\\\Epic Games\\\\Launcher\\\\Engine\\\\Binaries\\\\Win64\\\\CrashReportClient.exe",
+        26974136
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\vfs\\\\ProgramFilesCommonX64\\\\Microsoft Shared\\\\Office16\\\\Mso98win32client.dll",
+        26795808
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\lib\\\\modules\\\\intellij.libraries.compose.foundation.desktop.jar",
+        26536444
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Office16\\\\lync.exe",
+        26532096
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\lib\\\\product-backend.jar",
+        26370392
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\plugins\\\\vcs-svn\\\\lib\\\\sqlite.jar",
+        26178667
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\jbr\\\\bin\\\\dxcompiler.dll",
+        25846632
+    ],
+    [
+        "C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\148.0.7778.179\\\\dxcompiler.dll",
+        25668760
+    ],
+    [
+        "C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\148.0.7778.168\\\\dxcompiler.dll",
+        25667736
+    ],
+    [
+        "C:\\\\Program Files\\\\Microsoft Office\\\\root\\\\Integration\\\\Addons\\\\vc_redist.x64.exe",
+        25646544
+    ],
+    [
+        "C:\\\\Program Files\\\\JetBrains\\\\PyCharm 2025.3.1\\\\lib\\\\modules\\\\intellij.libraries.grpc.netty.shaded.jar",
+        25613096
+    ],
+    [
+        "C:\\\\Program Files\\\\Tailscale\\\\tailscale-ipn.exe",
+        25121784
+    ],
+    [
+        "C:\\\\Program Files\\\\Google\\\\Drive File Stream\\\\125.0.0.0\\\\switchblade_host.exe",
+        24840856
+    ],
+    [
+        "C:\\\\Program Files\\\\Tailscale\\\\tailscaled.exe",
+        24750584
+    ],
+    [
+        "C:\\\\Program Files\\\\NordVPN\\\\8.2.3.0\\\\Microsoft.Windows.SDK.NET.dll",
+        24421432
+    ],
+    [
+        "C:\\\\Program Files\\\\NordVPN\\\\8.3.6.0\\\\Microsoft.Windows.SDK.NET.dll",
+        24421432
+    ]
+]
